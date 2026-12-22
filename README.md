@@ -136,7 +136,7 @@ const daniel = {
 <!-- ============================ FOOTER ============================ -->
 <div align="center">
   <br/>
-  <i>"Talk is cheap. Show me the code."</i> — Linus Torvalds
+  <i>"Talk is cheap. Show me the code."</i> - Linus Torvalds
   <br/><br/>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90E2,50:1F3B73,100:0D1117&height=120&section=footer" width="100%" alt="Footer"/>
 </div>
