@@ -111,7 +111,7 @@ const daniel = {
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=DanielTomazi&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=4A90E2&icon_color=4A90E2&text_color=C9D1D9&ring_color=4A90E2" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielTomazi&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=4A90E2&text_color=C9D1D9" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielTomazi&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=4A90E2&text_color=C9D1D9&v=2" alt="Top languages"/>
 </div>
 
 <div align="center">
