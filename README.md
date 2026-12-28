@@ -8,13 +8,13 @@
 <p align="center">
   <a href="https://devdanieltomazi.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/daniel-tomazi/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-  <a href="mailto:EMAIL_PLACEHOLDER"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="mailto:daniel_tomazi_oliveira@hotmail.com"><b>Email</b></a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/danieltomaziii/"><b>Instagram</b></a>
 </p>
 
 I'm a mid-level software engineer at **Capgemini**, based in São Paulo, Brazil. I work across the stack, mostly with Java and Spring Boot on the back end and Angular or React on the front end.
 
-Outside work I build complete products to study how they work: a bank, a streaming service, an ERP. I also make browser games in C# and mods for PS2 classics. I have a B.Sc. in Computer Science and am preparing for a master's degree in technology.
+Outside work I build complete products to study how they work: a bank, a streaming service, an ERP. I also make browser games in C# and mods for all kinds of games and consoles. I have a B.Sc. in Computer Science and am preparing for a master's degree in technology.
 
 ## Selected work
 
@@ -62,9 +62,9 @@ Every project below is online. Click an image to open it.
       <p><a href="https://github.com/DanielTomazi/Tetris_Overdrive">Source code</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://tomazimods.vercel.app"><img src="assets/gamingmods.webp" width="100%" alt="Custom graffiti made for the PS2 game Getting Up"></a>
+      <a href="https://tomazimods.vercel.app"><img src="assets/gamingmods.webp" width="100%" alt="Custom graffiti of Daniel beside a wolf, painted on a wall inside a game"></a>
       <h3>Gaming Mods</h3>
-      <p>Mods for PS2 games: new graffiti for Getting Up, HD graphics for Harry Potter and a character menu for Bully, with a site to browse and download them.</p>
+      <p>Mods for all kinds of games on all kinds of consoles, with a site to browse and download them.</p>
       <p><sub>Python · Lua · Assembly · Angular</sub></p>
       <p><a href="https://github.com/DanielTomazi/GamingMods">Source code</a></p>
     </td>
