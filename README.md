@@ -1,142 +1,101 @@
-<!-- ============================ HEADER ============================ -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F3B73,100:4A90E2&height=220&section=header&text=Daniel%20Tomazi&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Header"/>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Daniel Tomazi, full-stack software engineer">
+</picture>
+</p>
 
-  <a href="https://devdanieltomazi.vercel.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4A90E2&center=true&vCenter=true&width=620&lines=Mid-Level+Software+Engineer+%40+Capgemini;Building+scalable+web+applications;Java+%E2%80%A2+TypeScript+%E2%80%A2+C%23+%E2%80%A2+Python;Always+learning%2C+always+shipping." alt="Typing SVG"/>
-  </a>
+<p align="center">
+  <a href="https://devdanieltomazi.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/daniel-tomazi/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:EMAIL_PLACEHOLDER"><b>Email</b></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/danieltomaziii/"><b>Instagram</b></a>
+</p>
 
-  <br/><br/>
+I'm a mid-level software engineer at **Capgemini**, based in São Paulo, Brazil. I work across the stack, mostly with Java and Spring Boot on the back end and Angular or React on the front end.
 
-  <a href="https://www.linkedin.com/in/daniel-tomazi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://devdanieltomazi.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4A90E2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:daniel_tomazi_oliveira@hotmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
-  <a href="https://www.instagram.com/danieltomaziii/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <img src="https://komarev.com/ghpvc/?username=DanielTomazi&color=4A90E2&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
-</div>
+Outside work I build complete products to study how they work: a bank, a streaming service, an ERP. I also make browser games in C# and mods for PS2 classics. I have a B.Sc. in Computer Science and am preparing for a master's degree in technology.
 
-<br/>
+## Selected work
 
-<!-- ============================ ABOUT ============================ -->
-## About Me
+Every project below is online. Click an image to open it.
 
 <table>
   <tr>
-    <td width="58%" valign="top">
-
-```typescript
-const daniel = {
-  role:      "Mid-Level Software Engineer",
-  company:   "Capgemini",
-  location:  "São Paulo, Brazil",
-  education: [
-    "B.Sc. in Computer Science",
-    "M.Sc. in Technology (upcoming)",
-  ],
-  focus:     ["Full-Stack Development", "Backend & APIs", "Game Development"],
-  languages: ["Portuguese (native)", "English"],
-  mindset:   "Keep learning. Build things that matter.",
-};
-```
-
-  </td>
-  <td width="42%" valign="top">
-
-**What I do**
-
-- Design and build **scalable web applications**, from the API down to the UI
-- Write clean, tested and maintainable code in **enterprise environments**
-- Explore **game development** and interactive experiences in my spare time
-- Keep learning new technologies and taking on new challenges
-
-**Currently**
-
-- Working at **Capgemini** as a Mid-Level Software Engineer
-- Getting ready for a **Master's degree** in Technology
-
-  </td>
+    <td width="50%" valign="top">
+      <a href="https://lastro-software-bancario.vercel.app"><img src="assets/lastro.webp" width="100%" alt="Lastro dashboard with total balance, account cards and a balance chart"></a>
+      <h3>Lastro</h3>
+      <p>A banking app with accounts, Pix transfers, statements and an audit log. Balances update in real time, and accounts are locked during each operation so simultaneous transfers stay consistent.</p>
+      <p><sub>Java · Spring Boot · Angular · PostgreSQL</sub></p>
+      <p><a href="https://github.com/DanielTomazi/Software_Bancario">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tomaziscreen.vercel.app"><img src="assets/tomaziscreen.webp" width="100%" alt="TomaziScreen home page featuring the animated film Spring"></a>
+      <h3>TomaziScreen</h3>
+      <p>A streaming platform with subscription plans, a creator studio and a video player written from scratch. It remembers where you stopped and keeps playing while you browse.</p>
+      <p><sub>Java · Spring Boot · Angular</sub></p>
+      <p><a href="https://github.com/DanielTomazi/TomaziScreen_ServicoStreaming">Source code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://mini-erp-java.vercel.app"><img src="assets/minierp.webp" width="100%" alt="Mini ERP dashboard with monthly revenue and order status"></a>
+      <h3>Mini ERP</h3>
+      <p>Business management for small companies: customers, products, stock, orders and sales indicators. The login page has a visitor account, so you can try it without signing up.</p>
+      <p><sub>Java · Spring Boot · React · PostgreSQL</sub></p>
+      <p><a href="https://github.com/DanielTomazi/mini-erp">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://pumpkin-run.vercel.app"><img src="assets/pumpkin.webp" width="100%" alt="Pumpkin Run gameplay in a graveyard at night"></a>
+      <h3>Pumpkin Run</h3>
+      <p>An endless runner with five biomes, boss fights, power-ups, missions and a shop. It runs in the browser, on desktop and mobile.</p>
+      <p><sub>C# · Blazor WebAssembly</sub></p>
+      <p><a href="https://github.com/DanielTomazi/PumpkinRun">Source code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://tetrisoverdrive.vercel.app"><img src="assets/tetris.webp" width="100%" alt="Tetris Overdrive menu with its five game modes"></a>
+      <h3>Tetris Overdrive</h3>
+      <p>Tetris with five modes, special blocks that set off chain reactions, and a bot you can watch play. Each piece has its own pattern as well as its own color, which helps color-blind players.</p>
+      <p><sub>C# · Blazor WebAssembly</sub></p>
+      <p><a href="https://github.com/DanielTomazi/Tetris_Overdrive">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tomazimods.vercel.app"><img src="assets/gamingmods.webp" width="100%" alt="Custom graffiti made for the PS2 game Getting Up"></a>
+      <h3>Gaming Mods</h3>
+      <p>Mods for PS2 games: new graffiti for Getting Up, HD graphics for Harry Potter and a character menu for Bully, with a site to browse and download them.</p>
+      <p><sub>Python · Lua · Assembly · Angular</sub></p>
+      <p><a href="https://github.com/DanielTomazi/GamingMods">Source code</a></p>
+    </td>
   </tr>
 </table>
 
-<!-- ============================ STACK ============================ -->
-## Tech Stack
+More projects are in my [portfolio](https://devdanieltomazi.vercel.app/) and [repositories](https://github.com/DanielTomazi?tab=repositories).
 
-<table align="center">
-  <tr>
-    <td align="right"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,ts,js,cs,python,cpp,go,kotlin,dart,php&theme=dark" alt="Languages"/></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,angular,vue,nextjs,html,css,tailwind,bootstrap&theme=dark" alt="Frontend"/></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=spring,nodejs,nestjs,dotnet,django,laravel&theme=dark" alt="Backend"/></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Mobile & Games</b></td>
-    <td><img src="https://skillicons.dev/icons?i=flutter,unity,unreal&theme=dark" alt="Mobile and Games"/></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="Databases"/></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Cloud & DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=azure,docker,git,maven,gradle&theme=dark" alt="Cloud and DevOps"/></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=vscode,idea,postman,figma&theme=dark" alt="Tools"/></td>
-  </tr>
-</table>
+## Tech stack
 
-<!-- ============================ PROJECTS ============================ -->
-<!--
-## Featured Projects
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Java, Spring, TypeScript, Angular, React, C#, .NET, Python, PostgreSQL, MongoDB, Docker, Azure, Kafka and Unity">
+</picture>
+</p>
 
-<div align="center">
-  <a href="https://github.com/DanielTomazi/REPO_1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DanielTomazi&repo=REPO_1&theme=dark&hide_border=true&bg_color=0D1117&title_color=4A90E2&icon_color=4A90E2&text_color=C9D1D9" alt="REPO_1"/>
-  </a>
-  <a href="https://github.com/DanielTomazi/REPO_2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DanielTomazi&repo=REPO_2&theme=dark&hide_border=true&bg_color=0D1117&title_color=4A90E2&icon_color=4A90E2&text_color=C9D1D9" alt="REPO_2"/>
-  </a>
-</div>
--->
+| Area | Tools |
+| :-- | :-- |
+| **Back end** | Java, Spring Boot, C#, .NET, Node.js, NestJS, Python, Django, PHP, Laravel |
+| **Front end** | TypeScript, JavaScript, Angular, React, Vue |
+| **Data and messaging** | PostgreSQL, MySQL, MongoDB, Kafka |
+| **Cloud and delivery** | Docker, Azure, AWS S3, Bamboo, Git |
+| **Quality** | JUnit, Mockito, SonarQube, Postman, Swagger |
+| **Games** | Unity, Blazor WebAssembly |
 
-<!-- ============================ STATS ============================ -->
-## GitHub Analytics
+## Contributions
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DanielTomazi&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=4A90E2&icon_color=4A90E2&text_color=C9D1D9&ring_color=4A90E2" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanielTomazi&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=4A90E2&text_color=C9D1D9&v=2" alt="Top languages"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=DanielTomazi&hide_border=true&background=0D1117&stroke=4A90E2&ring=4A90E2&fire=4A90E2&currStreakLabel=4A90E2&sideLabels=C9D1D9&dates=8B949E&sideNums=4A90E2&currStreakNum=FFFFFF" alt="GitHub streak" height="170"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DanielTomazi&bg_color=0D1117&color=C9D1D9&line=4A90E2&point=FFFFFF&area=true&area_color=4A90E2&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="Activity graph"/>
-</div>
-
-<!-- ============================ SNAKE ============================ -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanielTomazi/DanielTomazi/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DanielTomazi/DanielTomazi/output/github-contribution-grid-snake.svg">
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/DanielTomazi/DanielTomazi/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
-<!-- ============================ FOOTER ============================ -->
-<div align="center">
-  <br/>
-  <i>"Talk is cheap. Show me the code."</i> - Linus Torvalds
-  <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4A90E2,50:1F3B73,100:0D1117&height=120&section=footer" width="100%" alt="Footer"/>
-</div>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DanielTomazi/DanielTomazi/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/DanielTomazi/DanielTomazi/output/github-contribution-grid-snake.svg" width="100%" alt="Snake moving across my GitHub contribution graph">
+</picture>
+</p>
