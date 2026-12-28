@@ -14,7 +14,7 @@
 
 I'm a mid-level software engineer at **Capgemini**, based in São Paulo, Brazil. I work across the stack, mostly with Java and Spring Boot on the back end and Angular or React on the front end.
 
-Outside work I build complete products to study how they work: a bank, a streaming service, an ERP. I also make browser games in C# and mods for all kinds of games and consoles. I have a B.Sc. in Computer Science and am preparing for a master's degree in technology.
+Outside work I build complete products from scratch to study how they work, along with games and mods. I have a B.Sc. in Computer Science and am preparing for a master's degree in technology.
 
 ## Selected work
 
