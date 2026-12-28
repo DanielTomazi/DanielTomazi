@@ -9,7 +9,7 @@
   <a href="https://devdanieltomazi.vercel.app/"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/daniel-tomazi/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:daniel_tomazi_oliveira@hotmail.com"><b>Email</b></a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/danieltomaziii/"><b>Instagram</b></a>
+  <a href="https://www.instagram.com/danieltomazii/"><b>Instagram</b></a>
 </p>
 
 I'm a mid-level software engineer at **Capgemini**, based in São Paulo, Brazil. I work across the stack, mostly with Java and Spring Boot on the back end and Angular or React on the front end.
